@@ -1,0 +1,20 @@
+# Qwen2.5-VL 环境依赖
+# 使用命令: pip install -r requirements.txt
+
+# PyTorch (满足最低要求即可)
+torch>=2.1.0,<2.3.0
+torchvision>=0.16.0,<0.18.0
+torchaudio>=2.1.0,<2.3.0
+
+# Transformers 生态系统 (稳定版本)
+transformers>=4.37.0,<4.50.0
+datasets>=2.12.0,<2.20.0
+accelerate>=0.20.0,<0.30.0
+bitsandbytes>=0.41.0,<0.45.0
+
+# 图像处理和其他依赖
+pillow>=9.5.0,<11.0.0
+tqdm>=4.65.0,<5.0.0
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0,<3.0.0
+pyarrow>=10.0.0  # 用于读取 parquet 文件

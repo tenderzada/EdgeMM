@@ -1,0 +1,11 @@
+index,is_correct,gt,pred,category,difficulty,question,options,image_path,raw_response
+0,1,B,B,identity_reasoning,Unknown,麦德琳和塔克的实验能最好回答哪个问题？,当麦德琳的雪板上有一层薄蜡或一层厚蜡时，它是否能在较短的时间内滑下山坡？ | 当麦德琳的雪板上有一层蜡或没有蜡时，它是否能在较短的时间内滑下山坡？ | nan | nan,./mmb_preview_imgs/dev_0.jpg,B
+1,1,B,B,physical_property_reasoning,Unknown,以下哪项是劳拉和伊莎贝拉的测试可能显示的？,每批混凝土干燥所需的时间是否相同 | 新一批混凝土是否足够坚固可使用 | nan | nan,./mmb_preview_imgs/dev_1.jpg,B
+2,1,A,A,physical_property_reasoning,Unknown,以下哪项是这个实验中的因变量？,苏打水的温度 | 冰块的大小 | nan | nan,./mmb_preview_imgs/dev_2.jpg,A
+3,1,B,B,physical_property_reasoning,Unknown,以下哪项是这个实验中的自变量？,足球的飞行距离 | 足球中的气压 | nan | nan,./mmb_preview_imgs/dev_3.jpg,B
+4,0,A,B,physical_property_reasoning,Unknown,以下哪项是Devin的测试可能显示的？,当温度为50°C时天气站是否能正常工作 | 当有风时天气站的工作情况如何 | nan | nan,./mmb_preview_imgs/dev_4.jpg,B
+5,0,B,A,physical_property_reasoning,Unknown,鉴定Carson的实验最能回答的问题是什么？,在烤箱中烤30分钟后，使用的面粉类型是否会影响变褐色的松饼数量？ | 使用白面粉制作的松饼是否比使用全麦面粉制作的松饼体积更大？ | nan | nan,./mmb_preview_imgs/dev_5.jpg,A
+6,1,B,B,physical_property_reasoning,Unknown,以下哪种描述符合大维多利亚沙漠生态系统？,它有厚厚的湿润土壤。 | 它有干燥而薄的土壤。 | nan | nan,./mmb_preview_imgs/dev_6.jpg,B
+7,1,B,B,physical_property_reasoning,Unknown,下列哪个更好地描述了舌尖点海洋生命保护区的潮池生态系统？,水中营养物质较少，生物种类也较少。 | 水中营养物质丰富，生物种类繁多。 | nan | nan,./mmb_preview_imgs/dev_7.jpg,B
+8,1,A,A,physical_property_reasoning,Unknown,苹果树的哪个部分可能会长成一棵新树？,种子 | 叶子 | nan | nan,./mmb_preview_imgs/dev_8.jpg,A
+9,1,A,A,physical_property_reasoning,Unknown,哪种动物的四肢也适应滑翔？,北美飞鼠 | 狐猴 | nan | nan,./mmb_preview_imgs/dev_9.jpg,A
